@@ -1,11 +1,11 @@
 # Data-quality report
 
-Generated 2026-12-24T11:23:44+00:00 by `python -m observatory.run quality`.
+Generated 2026-12-24T17:55:27+00:00 by `python -m observatory.run quality`.
 **0 errors, 16 warnings, 3 notes.** Nothing is modified or dropped; flagged rows stay in the raw data.
 
 | level | check | subject | detail |
 |---|---|---|---|
-| warn | fx_stale | bcv/oficial | last row 2026-11-18T19:27:04+00:00 (856 h ago) |
+| warn | fx_stale | bcv/oficial | last row 2026-11-18T19:27:04+00:00 (862 h ago) |
 | warn | low_coverage | farmatodo | 2026-12-17: valid prices for 0/15 configured items (< 80%); layout change or block? |
 | warn | low_coverage | farmatodo | 2026-12-20: valid prices for 0/15 configured items (< 80%); layout change or block? |
 | warn | low_coverage | sigo | 2026-11-26: valid prices for 0/27 configured items (< 80%); layout change or block? |
